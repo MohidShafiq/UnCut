@@ -1,0 +1,79 @@
+{
+  "schema": "assetdeck/1",
+  "provider": "fab",
+  "id": "damaged_concrete_tbqmedor_2k",
+  "name": "Damaged Concrete Tbqmedor 2k",
+  "type": "textures",
+  "resolution": "2k",
+  "format": "zip",
+  "assetDir": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\damaged_concrete_tbqmedor_2k",
+  "maps": {
+    "albedo": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\damaged_concrete_tbqmedor_2k\\Damaged_Concrete_tbqmedor_2K_BaseColor.jpg",
+        "rel": "Damaged_Concrete_tbqmedor_2K_BaseColor.jpg"
+      }
+    ],
+    "normal_gl": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\damaged_concrete_tbqmedor_2k\\Damaged_Concrete_tbqmedor_2K_Normal.jpg",
+        "rel": "Damaged_Concrete_tbqmedor_2K_Normal.jpg"
+      }
+    ],
+    "normal_dx": [],
+    "roughness": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\damaged_concrete_tbqmedor_2k\\Damaged_Concrete_tbqmedor_2K_Roughness.jpg",
+        "rel": "Damaged_Concrete_tbqmedor_2K_Roughness.jpg"
+      }
+    ],
+    "metal": [],
+    "ao": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\damaged_concrete_tbqmedor_2k\\Damaged_Concrete_tbqmedor_2K_AO.jpg",
+        "rel": "Damaged_Concrete_tbqmedor_2K_AO.jpg"
+      }
+    ],
+    "displacement": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\damaged_concrete_tbqmedor_2k\\Damaged_Concrete_tbqmedor_2K_Displacement.jpg",
+        "rel": "Damaged_Concrete_tbqmedor_2K_Displacement.jpg"
+      }
+    ],
+    "opacity": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\damaged_concrete_tbqmedor_2k\\Damaged_Concrete_tbqmedor_2K_Opacity.jpg",
+        "rel": "Damaged_Concrete_tbqmedor_2K_Opacity.jpg"
+      }
+    ],
+    "hdri": [],
+    "model": [],
+    "ies": [],
+    "packed": [],
+    "other": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\damaged_concrete_tbqmedor_2k\\Damaged_Concrete_tbqmedor_2K_Bump.jpg",
+        "rel": "Damaged_Concrete_tbqmedor_2K_Bump.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\damaged_concrete_tbqmedor_2k\\Damaged_Concrete_tbqmedor_2K_Cavity.jpg",
+        "rel": "Damaged_Concrete_tbqmedor_2K_Cavity.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\damaged_concrete_tbqmedor_2k\\Damaged_Concrete_tbqmedor_2K_Gloss.jpg",
+        "rel": "Damaged_Concrete_tbqmedor_2K_Gloss.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\damaged_concrete_tbqmedor_2k\\Damaged_Concrete_tbqmedor_2K_Specular.jpg",
+        "rel": "Damaged_Concrete_tbqmedor_2K_Specular.jpg"
+      }
+    ]
+  },
+  "model": null,
+  "light": null,
+  "lod": null,
+  "engine": {
+    "target": "unity"
+  },
+  "createdAt": "2026-12-24T19:10:09.413Z"
+}

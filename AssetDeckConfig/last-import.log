@@ -1,0 +1,23 @@
+AssetDeck import log 2026-12-26 00:27:27Z
+connector    : 0.4.5
+asset        : Concrete Layers 02 (textures)
+assetDir     : E:\unity 6.6\unity 6  proj\MiddleEastern\Assets\AssetDeck\polyhaven\textures\concrete_layers_02
+inputs on disk: 7 file(s)
+   concrete_layers_02_ao_2k.jpg
+   concrete_layers_02_arm_2k.jpg
+   concrete_layers_02_diff_2k.jpg
+   concrete_layers_02_disp_2k.jpg
+   concrete_layers_02_nor_dx_2k.jpg
+   concrete_layers_02_nor_gl_2k.jpg
+   concrete_layers_02_rough_2k.jpg
+images on disk: 7
+result       : Imported material Concrete Layers 02 → Assets/AssetDeck/polyhaven/textures/concrete_layers_02/M_Concrete_Layers_02.mat
+material     : 4/6 map(s) bound
+in Assets/AssetDeck/polyhaven/textures/concrete_layers_02: 7 file(s)
+   concrete_layers_02_ao_2k.jpg
+   concrete_layers_02_arm_2k.jpg
+   concrete_layers_02_diff_2k.jpg
+   concrete_layers_02_disp_2k.jpg
+   concrete_layers_02_nor_dx_2k.jpg
+   concrete_layers_02_nor_gl_2k.jpg
+   concrete_layers_02_rough_2k.jpg

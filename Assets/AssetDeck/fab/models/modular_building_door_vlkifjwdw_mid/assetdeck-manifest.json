@@ -1,0 +1,81 @@
+{
+  "schema": "assetdeck/1",
+  "provider": "fab",
+  "id": "modular_building_door_vlkifjwdw_mid",
+  "name": "Modular Building Door Vlkifjwdw Mid",
+  "type": "models",
+  "resolution": "2k",
+  "format": "zip",
+  "assetDir": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\models\\modular_building_door_vlkifjwdw_mid",
+  "maps": {
+    "albedo": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\models\\modular_building_door_vlkifjwdw_mid\\textures\\Modular_Building_Door_vlkifjwdw_Mid_2K_BaseColor.jpg",
+        "rel": "textures/Modular_Building_Door_vlkifjwdw_Mid_2K_BaseColor.jpg"
+      }
+    ],
+    "normal_gl": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\models\\modular_building_door_vlkifjwdw_mid\\textures\\Modular_Building_Door_vlkifjwdw_Mid_2K_Normal.jpg",
+        "rel": "textures/Modular_Building_Door_vlkifjwdw_Mid_2K_Normal.jpg"
+      }
+    ],
+    "normal_dx": [],
+    "roughness": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\models\\modular_building_door_vlkifjwdw_mid\\textures\\Modular_Building_Door_vlkifjwdw_Mid_2K_Roughness.jpg",
+        "rel": "textures/Modular_Building_Door_vlkifjwdw_Mid_2K_Roughness.jpg"
+      }
+    ],
+    "metal": [],
+    "ao": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\models\\modular_building_door_vlkifjwdw_mid\\textures\\Modular_Building_Door_vlkifjwdw_Mid_2K_AO.jpg",
+        "rel": "textures/Modular_Building_Door_vlkifjwdw_Mid_2K_AO.jpg"
+      }
+    ],
+    "displacement": [],
+    "opacity": [],
+    "hdri": [],
+    "model": [
+      {
+        "path": "E:\\ASSETDESK\\fab downloads\\models\\modular_building_door_vlkifjwdw_mid\\Modular_Building_Door_vlkifjwdw_Mid.fbx",
+        "rel": "Modular_Building_Door_vlkifjwdw_Mid.fbx"
+      }
+    ],
+    "ies": [],
+    "packed": [],
+    "other": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\models\\modular_building_door_vlkifjwdw_mid\\textures\\Modular_Building_Door_vlkifjwdw_Mid_2K_Bump.jpg",
+        "rel": "textures/Modular_Building_Door_vlkifjwdw_Mid_2K_Bump.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\models\\modular_building_door_vlkifjwdw_mid\\textures\\Modular_Building_Door_vlkifjwdw_Mid_2K_Cavity.jpg",
+        "rel": "textures/Modular_Building_Door_vlkifjwdw_Mid_2K_Cavity.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\models\\modular_building_door_vlkifjwdw_mid\\textures\\Modular_Building_Door_vlkifjwdw_Mid_2K_Gloss.jpg",
+        "rel": "textures/Modular_Building_Door_vlkifjwdw_Mid_2K_Gloss.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\models\\modular_building_door_vlkifjwdw_mid\\textures\\Modular_Building_Door_vlkifjwdw_Mid_2K_Specular.jpg",
+        "rel": "textures/Modular_Building_Door_vlkifjwdw_Mid_2K_Specular.jpg"
+      },
+      {
+        "path": "E:\\ASSETDESK\\fab downloads\\models\\modular_building_door_vlkifjwdw_mid\\vlkifjwdw.json",
+        "rel": "vlkifjwdw.json"
+      }
+    ]
+  },
+  "model": {
+    "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\models\\modular_building_door_vlkifjwdw_mid\\Modular_Building_Door_Vlkifjwdw_Mid.fbx",
+    "rel": "Modular_Building_Door_Vlkifjwdw_Mid.fbx"
+  },
+  "light": null,
+  "lod": null,
+  "engine": {
+    "target": "unity"
+  },
+  "createdAt": "2026-12-24T15:56:52.084Z"
+}

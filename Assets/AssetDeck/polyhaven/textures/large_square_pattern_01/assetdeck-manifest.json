@@ -1,0 +1,71 @@
+{
+  "schema": "assetdeck/1",
+  "provider": "polyhaven",
+  "id": "large_square_pattern_01",
+  "name": "Large Square Pattern 01",
+  "type": "textures",
+  "resolution": "2k",
+  "format": "",
+  "assetDir": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\polyhaven\\textures\\large_square_pattern_01",
+  "maps": {
+    "albedo": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\polyhaven\\textures\\large_square_pattern_01\\large_square_pattern_01_diff_2k.jpg",
+        "rel": "large_square_pattern_01_diff_2k.jpg"
+      }
+    ],
+    "normal_gl": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\polyhaven\\textures\\large_square_pattern_01\\large_square_pattern_01_nor_gl_2k.jpg",
+        "rel": "large_square_pattern_01_nor_gl_2k.jpg"
+      }
+    ],
+    "normal_dx": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\polyhaven\\textures\\large_square_pattern_01\\large_square_pattern_01_nor_dx_2k.jpg",
+        "rel": "large_square_pattern_01_nor_dx_2k.jpg"
+      }
+    ],
+    "roughness": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\polyhaven\\textures\\large_square_pattern_01\\large_square_pattern_01_rough_2k.jpg",
+        "rel": "large_square_pattern_01_rough_2k.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\polyhaven\\textures\\large_square_pattern_01\\large_square_pattern_01_rough_ao_2k.jpg",
+        "rel": "large_square_pattern_01_rough_ao_2k.jpg"
+      }
+    ],
+    "metal": [],
+    "ao": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\polyhaven\\textures\\large_square_pattern_01\\large_square_pattern_01_ao_2k.jpg",
+        "rel": "large_square_pattern_01_ao_2k.jpg"
+      }
+    ],
+    "displacement": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\polyhaven\\textures\\large_square_pattern_01\\large_square_pattern_01_disp_2k.jpg",
+        "rel": "large_square_pattern_01_disp_2k.jpg"
+      }
+    ],
+    "opacity": [],
+    "hdri": [],
+    "model": [],
+    "ies": [],
+    "packed": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\polyhaven\\textures\\large_square_pattern_01\\large_square_pattern_01_arm_2k.jpg",
+        "rel": "large_square_pattern_01_arm_2k.jpg"
+      }
+    ],
+    "other": []
+  },
+  "model": null,
+  "light": null,
+  "lod": null,
+  "engine": {
+    "target": "unity"
+  },
+  "createdAt": "2026-12-25T19:26:13.069Z"
+}

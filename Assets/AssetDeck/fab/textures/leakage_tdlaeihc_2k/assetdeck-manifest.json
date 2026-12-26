@@ -1,0 +1,47 @@
+{
+  "schema": "assetdeck/1",
+  "provider": "fab",
+  "id": "leakage_tdlaeihc_2k",
+  "name": "Leakage Tdlaeihc 2k",
+  "type": "textures",
+  "resolution": "2k",
+  "format": "zip",
+  "assetDir": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\leakage_tdlaeihc_2k",
+  "maps": {
+    "albedo": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\leakage_tdlaeihc_2k\\Leakage_tdlaeihc_2K_BaseColor.jpg",
+        "rel": "Leakage_tdlaeihc_2K_BaseColor.jpg"
+      }
+    ],
+    "normal_gl": [],
+    "normal_dx": [],
+    "roughness": [],
+    "metal": [],
+    "ao": [],
+    "displacement": [],
+    "opacity": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\leakage_tdlaeihc_2k\\Leakage_tdlaeihc_2K_Opacity.jpg",
+        "rel": "Leakage_tdlaeihc_2K_Opacity.jpg"
+      }
+    ],
+    "hdri": [],
+    "model": [],
+    "ies": [],
+    "packed": [],
+    "other": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\leakage_tdlaeihc_2k\\Leakage_tdlaeihc_2K_Specular.jpg",
+        "rel": "Leakage_tdlaeihc_2K_Specular.jpg"
+      }
+    ]
+  },
+  "model": null,
+  "light": null,
+  "lod": null,
+  "engine": {
+    "target": "unity"
+  },
+  "createdAt": "2026-12-24T18:43:30.221Z"
+}

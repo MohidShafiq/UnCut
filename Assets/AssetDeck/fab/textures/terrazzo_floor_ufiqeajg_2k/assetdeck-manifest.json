@@ -1,0 +1,74 @@
+{
+  "schema": "assetdeck/1",
+  "provider": "fab",
+  "id": "terrazzo_floor_ufiqeajg_2k",
+  "name": "Terrazzo Floor Ufiqeajg 2k",
+  "type": "textures",
+  "resolution": "2k",
+  "format": "zip",
+  "assetDir": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\terrazzo_floor_ufiqeajg_2k",
+  "maps": {
+    "albedo": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\terrazzo_floor_ufiqeajg_2k\\Terrazzo_Floor_ufiqeajg_2K_BaseColor.jpg",
+        "rel": "Terrazzo_Floor_ufiqeajg_2K_BaseColor.jpg"
+      }
+    ],
+    "normal_gl": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\terrazzo_floor_ufiqeajg_2k\\Terrazzo_Floor_ufiqeajg_2K_Normal.jpg",
+        "rel": "Terrazzo_Floor_ufiqeajg_2K_Normal.jpg"
+      }
+    ],
+    "normal_dx": [],
+    "roughness": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\terrazzo_floor_ufiqeajg_2k\\Terrazzo_Floor_ufiqeajg_2K_Roughness.jpg",
+        "rel": "Terrazzo_Floor_ufiqeajg_2K_Roughness.jpg"
+      }
+    ],
+    "metal": [],
+    "ao": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\terrazzo_floor_ufiqeajg_2k\\Terrazzo_Floor_ufiqeajg_2K_AO.jpg",
+        "rel": "Terrazzo_Floor_ufiqeajg_2K_AO.jpg"
+      }
+    ],
+    "displacement": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\terrazzo_floor_ufiqeajg_2k\\Terrazzo_Floor_ufiqeajg_2K_Displacement.jpg",
+        "rel": "Terrazzo_Floor_ufiqeajg_2K_Displacement.jpg"
+      }
+    ],
+    "opacity": [],
+    "hdri": [],
+    "model": [],
+    "ies": [],
+    "packed": [],
+    "other": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\terrazzo_floor_ufiqeajg_2k\\Terrazzo_Floor_ufiqeajg_2K_Bump.jpg",
+        "rel": "Terrazzo_Floor_ufiqeajg_2K_Bump.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\terrazzo_floor_ufiqeajg_2k\\Terrazzo_Floor_ufiqeajg_2K_Cavity.jpg",
+        "rel": "Terrazzo_Floor_ufiqeajg_2K_Cavity.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\terrazzo_floor_ufiqeajg_2k\\Terrazzo_Floor_ufiqeajg_2K_Gloss.jpg",
+        "rel": "Terrazzo_Floor_ufiqeajg_2K_Gloss.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\terrazzo_floor_ufiqeajg_2k\\Terrazzo_Floor_ufiqeajg_2K_Specular.jpg",
+        "rel": "Terrazzo_Floor_ufiqeajg_2K_Specular.jpg"
+      }
+    ]
+  },
+  "model": null,
+  "light": null,
+  "lod": null,
+  "engine": {
+    "target": "unity"
+  },
+  "createdAt": "2026-12-25T19:15:26.578Z"
+}

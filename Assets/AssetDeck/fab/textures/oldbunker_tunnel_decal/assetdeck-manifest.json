@@ -1,0 +1,79 @@
+{
+  "schema": "assetdeck/1",
+  "provider": "fab",
+  "id": "military_oldbunker_tunnel_decal_concrete_damage_14_xfkwajk_2k",
+  "name": "Military Oldbunker Tunnel Decal Concrete Damage 14 Xfkwajk 2k",
+  "type": "textures",
+  "resolution": "2k",
+  "format": "zip",
+  "assetDir": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\military_oldbunker_tunnel_decal_concrete_damage_14_xfkwajk_2k",
+  "maps": {
+    "albedo": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\military_oldbunker_tunnel_decal_concrete_damage_14_xfkwajk_2k\\xfkwajk_2K_Basecolor.jpg",
+        "rel": "xfkwajk_2K_Basecolor.jpg"
+      }
+    ],
+    "normal_gl": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\military_oldbunker_tunnel_decal_concrete_damage_14_xfkwajk_2k\\xfkwajk_2K_Normal.jpg",
+        "rel": "xfkwajk_2K_Normal.jpg"
+      }
+    ],
+    "normal_dx": [],
+    "roughness": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\military_oldbunker_tunnel_decal_concrete_damage_14_xfkwajk_2k\\xfkwajk_2K_Roughness.jpg",
+        "rel": "xfkwajk_2K_Roughness.jpg"
+      }
+    ],
+    "metal": [],
+    "ao": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\military_oldbunker_tunnel_decal_concrete_damage_14_xfkwajk_2k\\xfkwajk_2K_AO.jpg",
+        "rel": "xfkwajk_2K_AO.jpg"
+      }
+    ],
+    "displacement": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\military_oldbunker_tunnel_decal_concrete_damage_14_xfkwajk_2k\\xfkwajk_2K_Displacement.jpg",
+        "rel": "xfkwajk_2K_Displacement.jpg"
+      }
+    ],
+    "opacity": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\military_oldbunker_tunnel_decal_concrete_damage_14_xfkwajk_2k\\xfkwajk_2K_Opacity.jpg",
+        "rel": "xfkwajk_2K_Opacity.jpg"
+      }
+    ],
+    "hdri": [],
+    "model": [],
+    "ies": [],
+    "packed": [],
+    "other": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\military_oldbunker_tunnel_decal_concrete_damage_14_xfkwajk_2k\\xfkwajk_2K_Bump.jpg",
+        "rel": "xfkwajk_2K_Bump.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\military_oldbunker_tunnel_decal_concrete_damage_14_xfkwajk_2k\\xfkwajk_2K_Cavity.jpg",
+        "rel": "xfkwajk_2K_Cavity.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\military_oldbunker_tunnel_decal_concrete_damage_14_xfkwajk_2k\\xfkwajk_2K_Gloss.jpg",
+        "rel": "xfkwajk_2K_Gloss.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\military_oldbunker_tunnel_decal_concrete_damage_14_xfkwajk_2k\\xfkwajk_2K_Specular.jpg",
+        "rel": "xfkwajk_2K_Specular.jpg"
+      }
+    ]
+  },
+  "model": null,
+  "light": null,
+  "lod": null,
+  "engine": {
+    "target": "unity"
+  },
+  "createdAt": "2026-12-24T16:43:19.104Z"
+}

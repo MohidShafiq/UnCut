@@ -1,0 +1,81 @@
+{
+  "schema": "assetdeck/1",
+  "provider": "fab",
+  "id": "industrial_abandonedfactory_wall_set_concrete_modular_02_xmioabiiy_mid",
+  "name": "Industrial Abandonedfactory Wall Set Concrete Modular 02 Xmioabiiy Mid",
+  "type": "models",
+  "resolution": "2k",
+  "format": "zip",
+  "assetDir": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\models\\industrial_abandonedfactory_wall_set_concrete_modular_02_xmioabiiy_mid",
+  "maps": {
+    "albedo": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\models\\industrial_abandonedfactory_wall_set_concrete_modular_02_xmioabiiy_mid\\textures\\Industrial_AbandonedFactory_Wall_Set_Concrete_Modular_02_xmioabiiy_Mid_2K_BaseColor.jpg",
+        "rel": "textures/Industrial_AbandonedFactory_Wall_Set_Concrete_Modular_02_xmioabiiy_Mid_2K_BaseColor.jpg"
+      }
+    ],
+    "normal_gl": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\models\\industrial_abandonedfactory_wall_set_concrete_modular_02_xmioabiiy_mid\\textures\\Industrial_AbandonedFactory_Wall_Set_Concrete_Modular_02_xmioabiiy_Mid_2K_Normal.jpg",
+        "rel": "textures/Industrial_AbandonedFactory_Wall_Set_Concrete_Modular_02_xmioabiiy_Mid_2K_Normal.jpg"
+      }
+    ],
+    "normal_dx": [],
+    "roughness": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\models\\industrial_abandonedfactory_wall_set_concrete_modular_02_xmioabiiy_mid\\textures\\Industrial_AbandonedFactory_Wall_Set_Concrete_Modular_02_xmioabiiy_Mid_2K_Roughness.jpg",
+        "rel": "textures/Industrial_AbandonedFactory_Wall_Set_Concrete_Modular_02_xmioabiiy_Mid_2K_Roughness.jpg"
+      }
+    ],
+    "metal": [],
+    "ao": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\models\\industrial_abandonedfactory_wall_set_concrete_modular_02_xmioabiiy_mid\\textures\\Industrial_AbandonedFactory_Wall_Set_Concrete_Modular_02_xmioabiiy_Mid_2K_AO.jpg",
+        "rel": "textures/Industrial_AbandonedFactory_Wall_Set_Concrete_Modular_02_xmioabiiy_Mid_2K_AO.jpg"
+      }
+    ],
+    "displacement": [],
+    "opacity": [],
+    "hdri": [],
+    "model": [
+      {
+        "path": "E:\\ASSETDESK\\fab downloads\\models\\industrial_abandonedfactory_wall_set_concrete_modular_02_xmioabiiy_mid\\Industrial_AbandonedFactory_Wall_Set_Concrete_Modular_02_xmioabiiy_Mid.fbx",
+        "rel": "Industrial_AbandonedFactory_Wall_Set_Concrete_Modular_02_xmioabiiy_Mid.fbx"
+      }
+    ],
+    "ies": [],
+    "packed": [],
+    "other": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\models\\industrial_abandonedfactory_wall_set_concrete_modular_02_xmioabiiy_mid\\textures\\Industrial_AbandonedFactory_Wall_Set_Concrete_Modular_02_xmioabiiy_Mid_2K_Bump.jpg",
+        "rel": "textures/Industrial_AbandonedFactory_Wall_Set_Concrete_Modular_02_xmioabiiy_Mid_2K_Bump.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\models\\industrial_abandonedfactory_wall_set_concrete_modular_02_xmioabiiy_mid\\textures\\Industrial_AbandonedFactory_Wall_Set_Concrete_Modular_02_xmioabiiy_Mid_2K_Cavity.jpg",
+        "rel": "textures/Industrial_AbandonedFactory_Wall_Set_Concrete_Modular_02_xmioabiiy_Mid_2K_Cavity.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\models\\industrial_abandonedfactory_wall_set_concrete_modular_02_xmioabiiy_mid\\textures\\Industrial_AbandonedFactory_Wall_Set_Concrete_Modular_02_xmioabiiy_Mid_2K_Gloss.jpg",
+        "rel": "textures/Industrial_AbandonedFactory_Wall_Set_Concrete_Modular_02_xmioabiiy_Mid_2K_Gloss.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\models\\industrial_abandonedfactory_wall_set_concrete_modular_02_xmioabiiy_mid\\textures\\Industrial_AbandonedFactory_Wall_Set_Concrete_Modular_02_xmioabiiy_Mid_2K_Specular.jpg",
+        "rel": "textures/Industrial_AbandonedFactory_Wall_Set_Concrete_Modular_02_xmioabiiy_Mid_2K_Specular.jpg"
+      },
+      {
+        "path": "E:\\ASSETDESK\\fab downloads\\models\\industrial_abandonedfactory_wall_set_concrete_modular_02_xmioabiiy_mid\\xmioabiiy.json",
+        "rel": "xmioabiiy.json"
+      }
+    ]
+  },
+  "model": {
+    "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\models\\industrial_abandonedfactory_wall_set_concrete_modular_02_xmioabiiy_mid\\Industrial_Abandonedfactory_Wall_Set_Concrete_Modular_02_Xmioabiiy_Mid.fbx",
+    "rel": "Industrial_Abandonedfactory_Wall_Set_Concrete_Modular_02_Xmioabiiy_Mid.fbx"
+  },
+  "light": null,
+  "lod": null,
+  "engine": {
+    "target": "unity"
+  },
+  "createdAt": "2026-12-24T12:07:49.048Z"
+}

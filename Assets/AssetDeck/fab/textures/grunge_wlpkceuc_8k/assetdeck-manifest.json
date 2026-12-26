@@ -1,0 +1,54 @@
+{
+  "schema": "assetdeck/1",
+  "provider": "fab",
+  "id": "grunge_wlpkceuc_8k",
+  "name": "Grunge Wlpkceuc 8k",
+  "type": "textures",
+  "resolution": "local",
+  "format": "zip",
+  "assetDir": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\grunge_wlpkceuc_8k",
+  "maps": {
+    "albedo": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\grunge_wlpkceuc_8k\\Grunge_wlpkceuc_1K_Brush.jpg",
+        "rel": "Grunge_wlpkceuc_1K_Brush.jpg"
+      }
+    ],
+    "normal_gl": [],
+    "normal_dx": [],
+    "roughness": [],
+    "metal": [],
+    "ao": [],
+    "displacement": [],
+    "opacity": [],
+    "hdri": [],
+    "model": [],
+    "ies": [],
+    "packed": [],
+    "other": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\grunge_wlpkceuc_8k\\Grunge_wlpkceuc_1K_Brush.jpg",
+        "rel": "Grunge_wlpkceuc_1K_Brush.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\grunge_wlpkceuc_8k\\Grunge_wlpkceuc_2K_Brush.jpg",
+        "rel": "Grunge_wlpkceuc_2K_Brush.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\grunge_wlpkceuc_8k\\Grunge_wlpkceuc_4K_Brush.jpg",
+        "rel": "Grunge_wlpkceuc_4K_Brush.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\grunge_wlpkceuc_8k\\Grunge_wlpkceuc_8K_Brush.jpg",
+        "rel": "Grunge_wlpkceuc_8K_Brush.jpg"
+      }
+    ]
+  },
+  "model": null,
+  "light": null,
+  "lod": null,
+  "engine": {
+    "target": "unity"
+  },
+  "createdAt": "2026-12-24T17:29:09.551Z"
+}

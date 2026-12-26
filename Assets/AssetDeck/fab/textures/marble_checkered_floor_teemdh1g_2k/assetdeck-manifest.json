@@ -1,0 +1,74 @@
+{
+  "schema": "assetdeck/1",
+  "provider": "fab",
+  "id": "marble_checkered_floor_teemdh1g_2k",
+  "name": "Marble Checkered Floor Teemdh1g 2k",
+  "type": "textures",
+  "resolution": "local",
+  "format": "zip",
+  "assetDir": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\marble_checkered_floor_teemdh1g_2k",
+  "maps": {
+    "albedo": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\marble_checkered_floor_teemdh1g_2k\\Marble_Checkered_Floor_teemdh1g_2K_BaseColor.jpg",
+        "rel": "Marble_Checkered_Floor_teemdh1g_2K_BaseColor.jpg"
+      }
+    ],
+    "normal_gl": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\marble_checkered_floor_teemdh1g_2k\\Marble_Checkered_Floor_teemdh1g_2K_Normal.jpg",
+        "rel": "Marble_Checkered_Floor_teemdh1g_2K_Normal.jpg"
+      }
+    ],
+    "normal_dx": [],
+    "roughness": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\marble_checkered_floor_teemdh1g_2k\\Marble_Checkered_Floor_teemdh1g_2K_Roughness.jpg",
+        "rel": "Marble_Checkered_Floor_teemdh1g_2K_Roughness.jpg"
+      }
+    ],
+    "metal": [],
+    "ao": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\marble_checkered_floor_teemdh1g_2k\\Marble_Checkered_Floor_teemdh1g_2K_AO.jpg",
+        "rel": "Marble_Checkered_Floor_teemdh1g_2K_AO.jpg"
+      }
+    ],
+    "displacement": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\marble_checkered_floor_teemdh1g_2k\\Marble_Checkered_Floor_teemdh1g_2K_Displacement.jpg",
+        "rel": "Marble_Checkered_Floor_teemdh1g_2K_Displacement.jpg"
+      }
+    ],
+    "opacity": [],
+    "hdri": [],
+    "model": [],
+    "ies": [],
+    "packed": [],
+    "other": [
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\marble_checkered_floor_teemdh1g_2k\\Marble_Checkered_Floor_teemdh1g_2K_Bump.jpg",
+        "rel": "Marble_Checkered_Floor_teemdh1g_2K_Bump.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\marble_checkered_floor_teemdh1g_2k\\Marble_Checkered_Floor_teemdh1g_2K_Cavity.jpg",
+        "rel": "Marble_Checkered_Floor_teemdh1g_2K_Cavity.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\marble_checkered_floor_teemdh1g_2k\\Marble_Checkered_Floor_teemdh1g_2K_Gloss.jpg",
+        "rel": "Marble_Checkered_Floor_teemdh1g_2K_Gloss.jpg"
+      },
+      {
+        "path": "E:\\unity 6.6\\unity 6  proj\\MiddleEastern\\Assets\\AssetDeck\\fab\\textures\\marble_checkered_floor_teemdh1g_2k\\Marble_Checkered_Floor_teemdh1g_2K_Specular.jpg",
+        "rel": "Marble_Checkered_Floor_teemdh1g_2K_Specular.jpg"
+      }
+    ]
+  },
+  "model": null,
+  "light": null,
+  "lod": null,
+  "engine": {
+    "target": "unity"
+  },
+  "createdAt": "2026-12-25T19:23:34.705Z"
+}
